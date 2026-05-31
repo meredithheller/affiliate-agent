@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Database
+data/
+
+# Generated images & logs
+output/
+logs/
+
+# Test scripts & artifacts
+test_image.py
+test_placement.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Mac
+.DS_Store
